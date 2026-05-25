@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Management Tool</title>
+    <link rel="stylesheet" href="level3task2.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Project Management Tool</h1>
+    </header>
+
+    <!-- Task Form -->
+    <section class="task-form">
+
+        <input type="text" id="taskInput" placeholder="Enter Task Name">
+
+        <input type="date" id="deadlineInput">
+
+        <select id="statusInput">
+            <option value="Pending">Pending</option>
+            <option value="In Progress">In Progress</option>
+            <option value="Completed">Completed</option>
+        </select>
+
+        <button onclick="addTask()">Add Task</button>
+    </section>
+
+    <!-- Task List -->
+    <section class="task-list">
+
+        <h2>Project Tasks</h2>
+
+        <div id="tasks-container"></div>
+    </section>
+
+    <script src="level3task2.js"></script>
+</body>
+</html>
